@@ -1,1 +1,1 @@
-# Core packages
+Core packages.
