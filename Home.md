@@ -19,3 +19,5 @@ This is a complete front-end service capable of receiving requests, generating r
 ### Generic server
 
 A generic server capable of serve responses based on metadata files stored in a local folder on a disk. It can only serve information stored as Dublin Core metadata files.
+
+[next...](https://github.com/pandzel/Demeter/wiki/Building-and-installation)
