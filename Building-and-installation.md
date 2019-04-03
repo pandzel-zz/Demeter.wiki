@@ -27,4 +27,5 @@ mvn clean install
 ```
 
 ## Deploy onto Apache Tomcat
-  - copy demeter-server/target/demeter-server-\<version\>.war into <TOMCAT_HOME>/webapps directory.
+  - copy `demeter-server/target/demeter-server-\<version\>.war` into `<TOMCAT_HOME>/webapps` directory,
+  - Additional deployment information[http://tomcat.apache.org/tomcat-9.0-doc/appdev/deployment.html].(http://tomcat.apache.org/tomcat-9.0-doc/appdev/deployment.html).
