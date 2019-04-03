@@ -2,11 +2,16 @@ It's easy to build and install Demeter.
 
 ## Install prerequisites
 
-### Java development kit
-Demeter default JDK for development, testing and deployment is AdoptOpenJDK ver. 12 with _hotspot_. You can download it from here: [https://adoptopenjdk.net/?variant=openjdk12&jvmVariant=hotspot](https://adoptopenjdk.net/?variant=openjdk12&jvmVariant=hotspot). Although it is not guaranteed it should also work with Oracle version available at [https://www.oracle.com/technetwork/java/index.html?ssSourceSiteId=ocomen](https://www.oracle.com/technetwork/java/index.html?ssSourceSiteId=ocomen).
+* Install Java Development Kit (version 8 or later), one of the following:
+  - [AdoptOpenJDK ver 12](https://adoptopenjdk.net/?variant=openjdk12&jvmVariant=hotspot) (recommended),
+  - [AdoptOpenJDK ver 8](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot),
+  - [Oracle JDK ver 12](https://www.oracle.com/technetwork/java/javase/downloads/index.html#JDK12),
+  - [Oracle JDK ver 8](https://www.oracle.com/technetwork/java/javase/downloads/index.html#JDK8).
 
-### Apache Maven
-Apache Maven is a _de facto_ default build tool for Java projects. You can obtain a compressed file with binaries from [http://maven.apache.org/download.cgi](http://maven.apache.org/download.cgi). Use the latest version.
+* Install Apache Maven
+  - Download link: [http://maven.apache.org/download.cgi](http://maven.apache.org/download.cgi),
+  - Currently, Demeter is being build by Apache Maven ver. 3.6.0.
 
-### Apache Tomcat
-Apache Tomcat is a web server. It can be downloaded from [https://tomcat.apache.org/download-90.cgi](https://tomcat.apache.org/download-90.cgi).
+* Install Apache Tomcat 9
+  - Download link: [https://tomcat.apache.org/download-90.cgi](https://tomcat.apache.org/download-90.cgi),
+  - Setup instructions: [https://tomcat.apache.org/tomcat-9.0-doc/setup.html](https://tomcat.apache.org/tomcat-9.0-doc/setup.html).
