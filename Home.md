@@ -1,6 +1,6 @@
 Welcome to the Demeter wiki!
 
-Demeter is an open source development toolkit deigned to build OAI-PMH repositories. It is entirely written in Java programming language utilizing best programming practices and design patterns.
+Demeter is an open source development toolkit deigned to build OAI-PMH repositories. It is entirely written in Java programming language utilizing best programming practices and design patterns. You can read more about OAI-PMH Initiative at: [https://www.openarchives.org/pmh/](https://www.openarchives.org/pmh/).
 
 It consist of the following modules:
 
