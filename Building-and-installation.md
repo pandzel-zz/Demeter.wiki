@@ -8,6 +8,9 @@ It's easy to build and install Demeter.
   - [Oracle JDK ver 12](https://www.oracle.com/technetwork/java/javase/downloads/index.html#JDK12),
   - [Oracle JDK ver 8](https://www.oracle.com/technetwork/java/javase/downloads/index.html#JDK8).
 
+* Install Git:
+  - Download from [https://git-scm.com/](https://git-scm.com/), choose right version for your operating system.
+
 * Install Apache Maven
   - Download link: [http://maven.apache.org/download.cgi](http://maven.apache.org/download.cgi),
   - Currently, Demeter is being build by Apache Maven ver. 3.6.0.
@@ -15,3 +18,13 @@ It's easy to build and install Demeter.
 * Install Apache Tomcat 9
   - Download link: [https://tomcat.apache.org/download-90.cgi](https://tomcat.apache.org/download-90.cgi),
   - Setup instructions: [https://tomcat.apache.org/tomcat-9.0-doc/setup.html](https://tomcat.apache.org/tomcat-9.0-doc/setup.html).
+
+## Build from sources
+```
+git clone https://github.com/pandzel/Demeter.git
+cd Demeter
+mvn clean install
+```
+
+## Deploy onto Apache Tomcat
+  - copy demeter-server/target/demeter-server-\<version\>.war into <TOMCAT_HOME>/webapps directory.
