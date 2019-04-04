@@ -8,8 +8,10 @@ It's easy to build and install Demeter.
   - [Oracle JDK ver 12](https://www.oracle.com/technetwork/java/javase/downloads/index.html#JDK12),
   - [Oracle JDK ver 8](https://www.oracle.com/technetwork/java/javase/downloads/index.html#JDK8).
 
+  Note, currently continuous integration through [Travis](https://travis-ci.org/) uses JDK 8.
+
 * Install Git:
-  - Download from [https://git-scm.com/](https://git-scm.com/), choose right version for your operating system.
+  - Download from [https://git-scm.com/](https://git-scm.com/), choose the right version for your operating system.
 
 * Install Apache Maven
   - Download link: [http://maven.apache.org/download.cgi](http://maven.apache.org/download.cgi),
