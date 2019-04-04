@@ -4,9 +4,9 @@ Demeter is an open source development toolkit deigned to build OAI-PMH repositor
 
 It consist of the following modules:
 
-### Core modules
+### Core packages
 
-Core modules is a foundation for all other modules. This is a collection of classes representing data model as well as utility classes providing manipulation methods allowing to build and parse OAI-PMH requests and responses.
+Core packages is a foundation for all other modules. This is a collection of classes representing data model as well as utility classes providing manipulation methods allowing to build and parse OAI-PMH requests and responses.
 
 ### HTTP client
 
