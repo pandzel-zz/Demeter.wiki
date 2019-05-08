@@ -1,13 +1,15 @@
-Generic server provides a quick way to setup your own repository and share its content through OAI-PMH protocol. Its is also a great template to study, expand and adapt to the individual needs of the organisation.
+Generic server provides a quick way to setup your own repository and share its content through OAI-PMH protocol. Its is also a great template to study, expand and adapt to the individual needs of the organization.
 
 ### Features
 * Full support of OAI-PMH protocol,
 * Easy to deploy and setup,
-* Simple, yet robust.
+* Simple, yet robust,
+* Extendable.
 
 ### Limitations
 * Only oai_dc schema supported,
-* No set hierarchy.
+* No set hierarchy,
+* Optional containers unavailable.
 
 # Installation and configuration
 
