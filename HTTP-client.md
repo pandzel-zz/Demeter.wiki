@@ -6,7 +6,7 @@ HTTP client is a ready to use component designed to send requests to the end poi
 * wrapper for [Apache HTTP client](https://hc.apache.org/httpcomponents-client-4.5.x/index.html).
 
 ### Usage
-1. The simplest way to use OAI-PMH HTTP client is to create an instance of a client with the URL of the OAI-PMH service, then send a request and receive and interpret response, for example:
+1. The simplest way to use OAI-PMH HTTP client is to create an instance of a client with the URL of the OAI-PMH service, then send a request, receive and finally interpret response, for example:
 ```
 // use 'Closeable' interface within 'try with resources' phrase to automatically close the client
 try ( Client oaiClient = new Client(new URL("http://example.com/oai")); ) {
