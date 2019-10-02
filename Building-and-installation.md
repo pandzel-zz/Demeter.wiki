@@ -21,6 +21,9 @@ It's easy to build and install Demeter.
   - Download link: [https://tomcat.apache.org/download-90.cgi](https://tomcat.apache.org/download-90.cgi),
   - Setup instructions: [https://tomcat.apache.org/tomcat-9.0-doc/setup.html](https://tomcat.apache.org/tomcat-9.0-doc/setup.html).
 
+* Install Apache Cassandra 3
+  - Download link and setup instructions: [http://cassandra.apache.org/download/](http://cassandra.apache.org/download/)
+
 ## Build from sources
 ```
 git clone https://github.com/pandzel/Demeter.git
