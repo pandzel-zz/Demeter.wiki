@@ -20,3 +20,5 @@ If your server is an Apache Tomcat, the easiest way is just to copy `demeter-ent
 
 ## Configuration
 Use [Enterprise Manager](https://github.com/pandzel/Demeter/wiki/Enterprise-Manager) to configure service and add data.
+
+[next...](https://github.com/pandzel/Demeter/wiki/Enterprise-Manager)
