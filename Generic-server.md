@@ -38,4 +38,4 @@ This file is located under `<USER_HOME>/oai` folder. It represents a response to
 * _baseURL_ - URL of the repository,
 * _adminEmail_ - list of emails of person(s) responsible for maintaining the repository.
 
-[next...](https://github.com/pandzel/Demeter/wiki/Enterprise-Manager)
+[next...](https://github.com/pandzel/Demeter/wiki/Enterprise-Server)
