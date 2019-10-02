@@ -1,4 +1,4 @@
-Enterprise server is a full implementation of OAI-PMH repository.
+Enterprise Server is a full implementation of OAI-PMH repository.
 
 ### Features
 * Full support of OAI-PMH protocol,
@@ -19,4 +19,4 @@ Each web server offers different mechanisms for deployment. Refer to the user gu
 If your server is an Apache Tomcat, the easiest way is just to copy `demeter-enterprise-server/target/demeter-enterprise-server-<version>.war` web application into the `<TOMCAT_HOME>/webapps` deployment directory and let the server unpack and install the application. Once its done, the application would be available at `http://<hostname>:<port>/demeter-enterprise-server-<version>` URL.
 
 ## Configuration
-Use Enterprise Server Manager to configure service and add data.
+Use [Enterprise Manager](https://github.com/pandzel/Demeter/wiki/Enterprise-Manager) to configure service and add data.
